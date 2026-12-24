@@ -1,0 +1,4 @@
+# Netlify reads this file and does not publish it.
+# Files under /room/ never change: a new build puts them at a new address.
+/room/*
+  Cache-Control: public, max-age=31536000, immutable

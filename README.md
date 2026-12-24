@@ -1,6 +1,6 @@
 # Neelesh Sirdana — Portfolio Website 🌐
 
-**Demo:** https://neeleshsirdana.netlify.app/
+**Demo:** https://neeleshsirdana.com/
 
 ---
 
@@ -12,7 +12,7 @@ Welcome! This site serves as my personal portfolio to showcase my projects, skil
 
 ## 🧰 Technologies & Tools Used
 
-- HTML / CSS / JavaScript / Node.js / Spline 
+- HTML / CSS / JavaScript / Node.js / WebGL 
 - Hosting & Deployment via Netlify
 
 ---
@@ -20,7 +20,7 @@ Welcome! This site serves as my personal portfolio to showcase my projects, skil
 ## 🎯 What’s Inside / Key Features
 
 - Clean, responsive, and modern layout — suitable for desktop and mobile  
-- Sections for: About, Projects, Skills/Technologies, Contact/Links  
+- Sections for: Projects (a 3D gallery and a list), Experience, About, Contact and Resume  
 - Easy navigation and direct links to live demos or GitHub repositories for projects  
 - Professional presentation for potential employers, collaborators, or clients  
 

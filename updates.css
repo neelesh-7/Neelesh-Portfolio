@@ -689,3 +689,19 @@ img.logo {
 .project-image-wrap picture {
   display: block;
 }
+
+/* ---------- Gallery palette ----------
+   The inner pages use the same pale wall colour and ink blue as the 3D room on the home page,
+   so moving between them feels like one site. Blue text on this background also reads more
+   clearly than it did on the old sky blue. */
+:root {
+  --primary-color--dark: #eef4fb;
+  --primary-color--black: #eef4fb;
+  --border-color--transparent: #eef4fb;
+  --background-color--background-secondary: #eef4fb;
+}
+
+.button:hover,
+.button.is-secondary {
+  background-color: #eef4fb;
+}

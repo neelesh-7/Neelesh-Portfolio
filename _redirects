@@ -3,6 +3,29 @@ https://neeleshsirdana.netlify.app/*  https://neeleshsirdana.com/:splat  301!
 # Netlify redirects (Netlify reads this file and does not publish it)
 # The old resume link now opens the current PDF resume
 /NeeleshSirdanaResume.docx  /Neelesh_Sirdana_Resume.pdf  301!
-# Blank page left over from an earlier upload
-/ibtportfolio       /projects.html#personal-and-school  301!
-/ibtportfolio.html  /projects.html#personal-and-school  301!
+# ---- below this line: written by build/build.py on every full build, do not edit ----
+# Pages that no longer exist
+/ServerBlank.html            /projects  301!
+/ServerBlank                 /projects  301!
+/serverblank.html            /projects  301!
+/serverblank                 /projects  301!
+/PoweredByKarizma.html       /projects  301!
+/PoweredByKarizma            /projects  301!
+/poweredbykarizma.html       /projects  301!
+/poweredbykarizma            /projects  301!
+/NewHorizonsWebsites.html    /projects  301!
+/NewHorizonsWebsites         /projects  301!
+/newhorizonswebsites.html    /projects  301!
+/newhorizonswebsites         /projects  301!
+/Clipper.html                /projects  301!
+/Clipper                     /projects  301!
+/clipper.html                /projects  301!
+/clipper                     /projects  301!
+/KnowYourClass.html          /projects  301!
+/KnowYourClass               /projects  301!
+/knowyourclass.html          /projects  301!
+/knowyourclass               /projects  301!
+/ibtportfolio                /projects  301!
+/ibtportfolio.html           /projects  301!
+/thanks                      /contact   301!
+/thanks.html                 /contact   301!
